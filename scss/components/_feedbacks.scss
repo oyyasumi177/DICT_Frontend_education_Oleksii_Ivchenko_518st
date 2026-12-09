@@ -1,0 +1,26 @@
+#reviews {
+  .carousel {
+    .card {
+      @include card;
+    }
+  }
+}
+
+#feedbacks {
+  .carousel {
+    .card {
+      min-width: 0;
+    }
+
+    &.slick-initialized {
+      display: block;
+      overflow: visible;
+      padding-bottom: 0;
+      scroll-snap-type: none;
+    }
+  }
+
+  .slick-dots li button:before {
+    color: $white;
+  }
+}

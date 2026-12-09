@@ -1,0 +1,106 @@
+#specialties {
+  .cards {
+    display: flex;
+    gap: 16px;
+    align-items: stretch;
+  }
+}
+
+#in-numbers {
+  .cards {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 16px;
+
+    .stat {
+      flex: 1;
+      text-align: center;
+    }
+  }
+}
+
+#feedbacks {
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .carousel {
+    display: flex;
+    gap: 16px;
+  }
+
+  .review footer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+}
+
+#science {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+#partners {
+  text-align: center;
+
+  .logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+  }
+}
+
+#admission {
+  .admission-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+
+#contacts {
+  text-align: center;
+
+  .contact-cols {
+    display: flex;
+    justify-content: space-around;
+  }
+
+  .socials {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+  }
+}
+
+#news {
+  .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .carousel {
+    display: flex;
+    gap: 16px;
+  }
+}
+
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
