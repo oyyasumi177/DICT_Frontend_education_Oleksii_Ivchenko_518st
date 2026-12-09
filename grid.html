@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout — D:/ICT</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+<div class="grid-layout">
+
+    <header class="grid-header">
+        <a href="index.html" class="grid-logo">
+            <img src="images/logo.svg" alt="Логотип D:/ICT" title="D:/ICT — на головну" width="100" height="30">
+        </a>
+        <p class="grid-title">Header</p>
+    </header>
+
+    <nav class="grid-nav" aria-label="Навігація">
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="index.html#specialties">Спеціальності</a></li>
+            <li><a href="index.html#news">Новини</a></li>
+            <li><a href="grid.html">Grid Layout</a></li>
+        </ul>
+    </nav>
+
+    <main class="grid-main">
+        <h1 class="h2">Основна частина сторінки</h1>
+        <p>Це приклад контенту, розміщеного за допомогою CSS Grid.</p>
+
+        <section class="gallery-block">
+            <h2 class="h4">Галерея зображень</h2>
+            <div class="gallery">
+                <figure><img src="https://picsum.photos/seed/grid1/600/600" alt="Фото 1" title="Фото 1" width="600" height="600"></figure>
+                <figure><img src="https://picsum.photos/seed/grid2/300/300" alt="Фото 2" title="Фото 2" width="300" height="300"></figure>
+                <figure><img src="https://picsum.photos/seed/grid3/300/300" alt="Фото 3" title="Фото 3" width="300" height="300"></figure>
+                <figure><img src="https://picsum.photos/seed/grid4/300/300" alt="Фото 4" title="Фото 4" width="300" height="300"></figure>
+                <figure><img src="https://picsum.photos/seed/grid5/300/300" alt="Фото 5" title="Фото 5" width="300" height="300"></figure>
+                <figure><img src="https://picsum.photos/seed/grid6/300/300" alt="Фото 6" title="Фото 6" width="300" height="300"></figure>
+                <figure><img src="https://picsum.photos/seed/grid7/300/300" alt="Фото 7" title="Фото 7" width="300" height="300"></figure>
+                <figure><img src="https://picsum.photos/seed/grid8/600/300" alt="Фото 8" title="Фото 8" width="600" height="300"></figure>
+            </div>
+        </section>
+    </main>
+
+    <aside class="grid-sidebar">
+        <h2 class="h5">Sidebar</h2>
+        <p>Додатковий блок збоку: посилання, новини або реклама.</p>
+    </aside>
+
+    <footer class="grid-footer">
+        <p><small>&copy; 2026 Усі права захищено</small></p>
+    </footer>
+
+</div>
+
+</body>
+</html>
